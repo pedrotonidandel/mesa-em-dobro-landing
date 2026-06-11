@@ -53,10 +53,8 @@ function Nav() {
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/70 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
         <a href="/" className="flex items-center gap-2">
-          <span className="grid h-8 w-8 place-items-center rounded-full bg-gradient-passport text-primary-foreground">
-            <span className="font-display text-sm">M</span>
-          </span>
-          <span className="font-display text-lg tracking-tight">Mesa em Dobro</span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo.png" alt="Mesa em Dobro" className="h-11 w-11 object-contain" />
         </a>
         <nav className="hidden items-center gap-8 text-sm text-muted-foreground md:flex">
           <a href="#como-funciona" className="transition-colors hover:text-foreground">Como funciona</a>
@@ -65,9 +63,6 @@ function Nav() {
           <a href="#faq" className="transition-colors hover:text-foreground">Dúvidas</a>
         </nav>
         <div className="flex items-center gap-3">
-          <a href="#" className="hidden text-sm text-muted-foreground transition-colors hover:text-foreground sm:inline">
-            Entrar
-          </a>
           <a
             href="#interesse"
             className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-3.5 py-2 text-sm font-medium text-foreground shadow-card transition-transform hover:-translate-y-0.5"
@@ -605,9 +600,8 @@ function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-4">
         <div className="md:col-span-2">
           <div className="flex items-center gap-2">
-            <span className="grid h-8 w-8 place-items-center rounded-full bg-gradient-passport text-primary-foreground">
-              <span className="font-display text-sm">M</span>
-            </span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logo.png" alt="Mesa em Dobro" className="h-12 w-12 object-contain" />
             <span className="font-display text-lg">Mesa em Dobro</span>
           </div>
           <p className="mt-4 max-w-sm text-sm text-muted-foreground">

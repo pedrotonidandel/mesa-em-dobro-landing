@@ -20,10 +20,17 @@ export const metadata: Metadata = {
   title: 'Mesa em Dobro — Compre 1, ganhe 1 nos melhores restaurantes',
   description:
     'Clube gastronômico de descoberta. Assine e ganhe o segundo prato por nossa conta em restaurantes selecionados da sua cidade.',
+  icons: {
+    icon: [
+      { url: '/logo.png', type: 'image/png' },
+    ],
+    apple: '/logo.png',
+  },
   openGraph: {
     title: 'Mesa em Dobro — Clube Gastronômico',
     description: 'Compre 1, ganhe 1 nos melhores restaurantes selecionados da sua cidade.',
     type: 'website',
+    images: [{ url: '/logo.png', width: 1024, height: 1024, alt: 'Mesa em Dobro' }],
   },
 }
 
